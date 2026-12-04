@@ -1,0 +1,20 @@
+{
+  "name": "selenium_wire",
+  "package": "selenium-wire",
+  "version": "1.0.0",
+  "title": "مكتبة selenium_wire — مكتبة seleniumwire للغة APL للغة APL",
+  "description": "مكتبة seleniumwire للغة APL. كلمات عربية للغة APL تلف حزمة seleniumwire.",
+  "entry": "selenium_wire_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "selenium-wire"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "selenium_wire"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-selenium_wire"
+}
